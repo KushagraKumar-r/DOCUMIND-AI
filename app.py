@@ -8,7 +8,7 @@ from src.generator import create_rag_chain
 
 load_dotenv()
 
-st.title("Nexus RAG Assistant 🚀")
+st.title("LLM From Scratch  Assistant 🚀")
 
 # 1. Initialize session state agar wo pehle se nahi hai
 if "chain" not in st.session_state:

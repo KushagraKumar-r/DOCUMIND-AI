@@ -22,3 +22,4 @@ langsmith
 ragas
 
 langchain-groq
+streamlit
